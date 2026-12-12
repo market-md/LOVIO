@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --color-milk: #FDFBF9;
+  --color-cream: #F9F5F2;
+  --color-blush: #F8E9EE;
+  --color-rose: #C85C78;
+  --color-rose-deep: #A6425D;
+  --color-lavender: #EFEBF8;
+  --color-lavender-deep: #7A69A6;
+  --color-ink: #2A1E26;
+  --color-ink-muted: #6C5863;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FDFBF9;
+    color: #2A1E26;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Soft botanical & satin glass surfaces */
+.lovio-glass {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(42, 30, 38, 0.08);
+}
+
+.lovio-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(42, 30, 38, 0.08);
+  box-shadow: 0 8px 30px -12px rgba(92, 54, 71, 0.08);
+}
+
+.lovio-paper-texture {
+  background-color: #FFFDFB;
+  background-image: radial-gradient(rgba(166, 66, 93, 0.04) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Envelope 3D perspective helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(166, 66, 93, 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(166, 66, 93, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

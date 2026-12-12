@@ -1,0 +1,6 @@
+{
+  "name": "LOVIO — Пространство для двоих",
+  "description": "Романтическая платформа для пар: волшебные открытки, письма в будущее, книга 100 причин, общие воспоминания и игры для двоих. A little world made for two.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
